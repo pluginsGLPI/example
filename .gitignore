@@ -1,5 +1,5 @@
 dist/
 vendor/
+var/
 .gh_token
 *.min.*
-
