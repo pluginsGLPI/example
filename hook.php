@@ -479,7 +479,7 @@ function plugin_example_dynamicReport($parm)
         echo 'Single data : add1 <br>';
         print $parm['add1'] . '<br>';
         echo 'Array data : add2 <br>';
-        Html::printCleanArray($parm['add2']);
+        dump($parm['add2']);
 
         // Return true if personalized display is done
         return true;
